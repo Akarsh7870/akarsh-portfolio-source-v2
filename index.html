@@ -1,18 +1,180 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌐</text></svg>" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#05060a" />
-    <meta name="description" content="Akarsh Oraganti — Cloud Computing Graduate, AWS Enthusiast, Sales & Team Leader based in Dublin, Ireland." />
-    <title>Akarsh Oraganti — Cloud &amp; Technical Sales Portfolio</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Akarsh Oraganti — Tech Sales, Powered by Cloud</title>
+<meta name="description" content="Akarsh Oraganti: B2B/SMB tech sales at eir Ireland with an MSc in Cloud Computing. Dublin, Ireland." />
+<link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+<style>
+:root{--bg:#04070d;--bg2:#07101e;--panel:#0a1626;--panel2:#0d1c31;--line:rgba(56,189,248,.18);--cyan:#22d3ee;--cyan2:#38bdf8;--text:#e8f2fb;--muted:#9db4c8;--dim:#647d94;--radius:18px}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:radial-gradient(1100px 600px at 85% -10%,rgba(34,211,238,.14),transparent 60%),radial-gradient(900px 700px at -10% 30%,rgba(56,189,248,.10),transparent 60%),linear-gradient(180deg,var(--bg),var(--bg2) 55%,var(--bg));color:var(--text);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);background:rgba(4,7,13,.78);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:.04em;font-size:.95rem}
+.mono{width:38px;height:38px;border-radius:10px;display:grid;place-items:center;background:linear-gradient(135deg,rgba(34,211,238,.25),rgba(56,189,248,.08));border:1px solid var(--line);color:var(--cyan);font-weight:900}
+.links{display:flex;gap:26px;font-size:.92rem;color:var(--muted)}
+.links a:hover{color:var(--cyan)}
+.avail{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.8rem;color:var(--cyan);white-space:nowrap}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--cyan);box-shadow:0 0 10px var(--cyan)}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;padding:72px 0 54px}
+.kicker{color:var(--cyan);font-size:.8rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;margin-bottom:18px}
+h1{font-size:clamp(2.6rem,6vw,4.4rem);line-height:1.04;font-weight:900;letter-spacing:-.02em}
+h1 .grad{background:linear-gradient(90deg,var(--cyan),var(--cyan2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--muted);font-size:1.12rem;margin:22px 0 30px;max-width:34rem}
+.sub strong{color:var(--text)}
+.btns{display:flex;flex-wrap:wrap;gap:14px}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 24px;border-radius:12px;font-weight:700;font-size:.95rem;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-p{background:linear-gradient(90deg,var(--cyan),var(--cyan2));color:#03202e;box-shadow:0 8px 30px rgba(34,211,238,.28)}
+.btn-g{border:1px solid var(--line);color:var(--text);background:rgba(13,28,49,.5)}
+.visual{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:0 30px 70px rgba(0,0,0,.5)}
+.visual-head{display:flex;justify-content:space-between;color:var(--dim);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;margin-bottom:14px}
+.visual-head b{color:var(--cyan)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:var(--radius);background:rgba(10,22,38,.72);overflow:hidden;margin:8px 0 84px}
+.stat{padding:26px 22px;border-right:1px solid var(--line)}
+.stat:last-child{border-right:0}
+.stat .n{font-size:1.9rem;font-weight:900;color:var(--cyan);line-height:1.1}
+.stat .l{color:var(--muted);font-size:.88rem;margin-top:5px}
+section{padding:64px 0}
+.sec-k{color:var(--cyan);font-size:.78rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:900;letter-spacing:-.01em;margin:10px 0 16px}
+.lead{color:var(--muted);max-width:46rem;font-size:1.05rem}
+.grid{display:grid;gap:20px;margin-top:36px}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{background:linear-gradient(165deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:var(--radius);padding:28px;transition:transform .15s,border-color .15s}
+.card:hover{transform:translateY(-3px);border-color:rgba(56,189,248,.45)}
+.card h3{font-size:1.18rem;margin-bottom:8px}
+.card p{color:var(--muted);font-size:.96rem}
+.tag{display:inline-block;border:1px solid var(--line);color:var(--cyan);border-radius:999px;padding:3px 11px;font-size:.76rem;font-weight:600;margin:0 6px 8px 0}
+.role{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.when{color:var(--cyan);font-size:.85rem;font-weight:700;white-space:nowrap}
+.where{color:var(--dim);font-size:.9rem;margin-bottom:10px}
+ul{margin:10px 0 0 18px;color:var(--muted);font-size:.96rem}
+li{margin-bottom:7px}
+li::marker{color:var(--cyan)}
+.arch{display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin:20px 0 6px}
+.node{background:rgba(34,211,238,.09);border:1px solid var(--line);border-radius:10px;padding:8px 13px;font-size:.82rem;font-weight:700;color:var(--text)}
+.arrow{color:var(--cyan);font-weight:900}
+.skill h3{color:var(--cyan);font-size:.85rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:14px}
+.contact{text-align:center;padding:84px 0}
+.contact .btns{justify-content:center;margin-top:28px}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--dim);font-size:.88rem}
+.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.foot a:hover{color:var(--cyan)}
+@media(max-width:900px){.hero{grid-template-columns:1fr;padding:48px 0 40px}.g3,.g2{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.stat{border-bottom:1px solid var(--line)}.links{display:none}section{padding:48px 0}}
+</style>
+</head>
+<body>
+<nav><div class="wrap nav-in">
+  <a class="brand" href="#top"><span class="mono">AO</span> AKARSH ORAGANTI</a>
+  <div class="links"><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
+  <span class="avail"><span class="dot"></span> Open to work · Dublin</span>
+</div></nav>
+
+<header class="wrap hero" id="top">
+  <div>
+    <p class="kicker">Tech Sales · Cloud · Dublin, Ireland</p>
+    <h1>Tech sales,<br/>powered by <span class="grad">cloud.</span></h1>
+    <p class="sub">I'm <strong>Akarsh Oraganti</strong> — B2B/SMB sales professional at <strong>eir Ireland</strong> with an <strong>MSc in Cloud Computing</strong>. I sell technical products to business owners in plain language, and I understand the cloud technology behind them.</p>
+    <div class="btns">
+      <a class="btn btn-p" href="#projects">View projects →</a>
+      <a class="btn btn-g" href="#contact">Contact me</a>
+      <a class="btn btn-g" href="./cv.html">Download CV</a>
+    </div>
+  </div>
+  <div class="visual" aria-hidden="true">
+    <div class="visual-head"><span>Cloud architecture</span><b>● Live</b></div>
+    <svg viewBox="0 0 520 360" width="100%" role="img" aria-label="Isometric cloud infrastructure illustration">
+      <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#38bdf8"/></linearGradient></defs>
+      <g stroke="rgba(56,189,248,.16)"><path d="M20 300 L260 180 L500 300 L260 420 Z" fill="rgba(13,28,49,.6)"/><path d="M80 270 L260 180 L440 270 M140 240 L260 180 L380 240 M200 210 L260 180 L320 210" fill="none"/></g>
+      <g><rect x="228" y="86" width="64" height="86" rx="8" fill="#0d1c31" stroke="#38bdf8"/><path d="M240 108h40M240 126h40M240 144h40" stroke="#22d3ee" stroke-width="4" stroke-linecap="round"/></g>
+      <ellipse cx="352" cy="96" rx="42" ry="24" fill="rgba(34,211,238,.18)" stroke="url(#g1)" stroke-width="2"/>
+      <g><rect x="118" y="196" width="52" height="64" rx="8" fill="#0d1c31" stroke="#38bdf8"/><circle cx="144" cy="218" r="9" fill="none" stroke="#22d3ee" stroke-width="3"/><path d="M144 227v18" stroke="#22d3ee" stroke-width="3"/></g>
+      <g><rect x="356" y="206" width="56" height="56" rx="10" fill="#0d1c31" stroke="#38bdf8"/><path d="M372 234l10 10 18-20" fill="none" stroke="#22d3ee" stroke-width="4" stroke-linecap="round"/></g>
+      <g stroke="url(#g1)" stroke-width="2.5" fill="none" stroke-dasharray="6 6"><path d="M260 172 L170 196"/><path d="M292 130 L352 120"/><path d="M282 172 L356 216"/><path d="M170 260 L260 300 L356 262"/></g>
+      <circle cx="260" cy="300" r="7" fill="#22d3ee"/>
+      <g fill="#9db4c8" font-family="inherit" font-size="13" font-weight="700"><text x="216" y="70">AWS</text><text x="322" y="62">CLOUD</text><text x="104" y="186">SECURITY</text><text x="348" y="196">RESULTS</text></g>
+    </svg>
+    <p style="color:var(--muted);font-size:.92rem;margin-top:8px">Sales instinct from the store floor. Cloud fluency from the MSc. One profile, both languages: business and technical.</p>
+  </div>
+</header>
+
+<div class="wrap"><div class="stats">
+  <div class="stat"><div class="n">150%+</div><div class="l">of monthly sales target</div></div>
+  <div class="stat"><div class="n">5% → 150%</div><div class="l">SMB achievement, sustained 5 months</div></div>
+  <div class="stat"><div class="n">Team of 7</div><div class="l">at 100%+ across four KPIs</div></div>
+  <div class="stat"><div class="n">MSc</div><div class="l">Cloud Computing, NCI Dublin</div></div>
+</div></div>
+
+<section id="about"><div class="wrap">
+  <p class="sec-k">About</p><h2>Hybrid by design: seller + cloud graduate</h2>
+  <p class="lead">Three years at eir Ireland selling broadband, VoIP and business services to SMB owners — store-based, face-to-face, needs-first conversations where trust and plain language close the deal. Alongside that, an MSc in Cloud Computing and a B.Tech in Computer Science, so technical buyers get straight answers and business buyers get zero jargon. Top Performer in Region, Employee of the Month 6+ times, and eir's nine-month Platform Programme completed with Distinction.</p>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <p class="sec-k">Experience</p><h2>Where I've worked</h2>
+  <div class="grid g2">
+    <article class="card"><div class="role"><h3>Store Manager</h3><span class="when">Dec 2026 – Present</span></div><p class="where">eir Ireland, Dublin</p>
+      <ul><li>Lead and coach a team of 7, accountable for store performance at 100%+ of target across Broadband, Bill Pay, Prepay and Accessories.</li><li>Own KPI reporting, service standards and escalated customer and retention conversations.</li></ul></article>
+    <article class="card"><div class="role"><h3>SMB Specialist / Business Specialist</h3><span class="when">Nov 2024 – Present</span></div><p class="where">eir Ireland, Dublin</p>
+      <ul><li>Store-based B2B selling to business owners: needs analysis, VoIP and business broadband recommendations explained in plain terms, follow-up, referrals and retention.</li><li>Drove SMB achievement from 5% to 150% of target, sustained over five months, with disciplined CRM pipeline follow-up.</li></ul></article>
+    <article class="card"><div class="role"><h3>Programmer Analyst Trainee</h3><span class="when">Jan – Aug 2023</span></div><p class="where">Savantis Solutions (client: HCLTech), India</p>
+      <ul><li>Trainee software role in an enterprise delivery team: structured development, testing before handover, documenting work for others to follow.</li></ul></article>
+    <article class="card"><div class="role"><h3>Student Intern</h3><span class="when">May – Dec 2022</span></div><p class="where">Tryolo, India (remote)</p>
+      <ul><li>Development internship with exposure to Java, SQL, Git, HTML and CSS in a shared codebase, working to briefs and deadlines.</li></ul></article>
+    <article class="card"><div class="role"><h3>Student Intern</h3><span class="when">Mar – May 2022</span></div><p class="where">Wipro, India</p>
+      <ul><li>Student internship focused on technical learning and professional development in a large IT services organisation.</li></ul></article>
+    <article class="card"><div class="role"><h3>Education</h3><span class="when">2018 – 2024</span></div><p class="where">Dublin &amp; India</p>
+      <ul><li>MSc Cloud Computing — National College of Ireland, Dublin (2023–2024).</li><li>B.Tech Computer Science Engineering, First Class (2018–2022).</li><li>eir Platform Programme (nine months) — completed with Distinction.</li></ul></article>
+  </div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <p class="sec-k">Projects</p><h2>Selected work</h2>
+  <div class="grid g3">
+    <article class="card"><h3>Cloud Storage Optimization Framework</h3><p class="where">MSc thesis · National College of Ireland</p>
+      <p>AWS pipeline that cuts cloud storage cost and risk: SHA-256 deduplication checked against DynamoDB, Gzip compression, AES-256 encryption via KMS, and S3 lifecycle policies tiering cold data to Glacier — monitored with CloudWatch and Cost Explorer, tested to 10GB.</p>
+      <div class="arch"><span class="node">S3</span><span class="arrow">→</span><span class="node">Lambda</span><span class="arrow">→</span><span class="node">DynamoDB</span><span class="arrow">→</span><span class="node">KMS</span><span class="arrow">→</span><span class="node">Glacier</span></div>
+      <span class="tag">AWS</span><span class="tag">EventBridge</span><span class="tag">Step Functions</span><span class="tag">CloudWatch</span></article>
+    <article class="card"><h3>SMB Sales Turnaround</h3><p class="where">eir Ireland</p>
+      <p>Rebuilt an underperforming SMB sales motion in store: honest needs analysis with business owners, consultative recommendations, structured follow-up and referral building. Result: SMB achievement from 5% to 150% of target, sustained five months.</p>
+      <div class="arch"><span class="node">5%</span><span class="arrow">→</span><span class="node">150%</span><span class="node">5 months sustained</span></div>
+      <span class="tag">B2B Sales</span><span class="tag">Account Management</span><span class="tag">CRM</span></article>
+    <article class="card"><h3>Team Performance Leadership</h3><p class="where">eir Ireland</p>
+      <p>Leading a team of 7 to 100%+ across four KPIs — Broadband, Bill Pay, Prepay and Accessories — through coaching, one-to-ones and clear daily priorities, while handling escalations and retention conversations.</p>
+      <div class="arch"><span class="node">Team of 7</span><span class="node">100%+ × 4 KPIs</span></div>
+      <span class="tag">Leadership</span><span class="tag">Coaching</span><span class="tag">KPI Management</span></article>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <p class="sec-k">Skills</p><h2>What I bring</h2>
+  <div class="grid g3">
+    <article class="card skill"><h3>Sales</h3><span class="tag">B2B / SMB Sales</span><span class="tag">Consultative Selling</span><span class="tag">Account Management</span><span class="tag">Retention &amp; Referrals</span><span class="tag">Needs Analysis</span><span class="tag">Objection Handling</span><span class="tag">Team Leadership &amp; Coaching</span></article>
+    <article class="card skill"><h3>Cloud</h3><span class="tag">Cloud Computing (MSc)</span><span class="tag">AWS Fundamentals</span><span class="tag">S3 · Lambda · DynamoDB · KMS</span><span class="tag">Cloud Architecture Concepts</span><span class="tag">Explaining Tech Simply</span></article>
+    <article class="card skill"><h3>Tools</h3><span class="tag">Salesforce CRM (working knowledge)</span><span class="tag">HTML/CSS</span><span class="tag">Python Basics</span><span class="tag">Git Basics</span><span class="tag">Excel &amp; Office</span><span class="tag">English · Telugu · Hindi</span></article>
+  </div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <p class="sec-k">Contact</p><h2>Let's talk tech sales + cloud</h2>
+  <p class="lead" style="margin:0 auto">Open to tech sales, cloud sales and technical sales roles in Dublin and across Ireland. Usually reply within a day.</p>
+  <div class="btns">
+    <a class="btn btn-p" href="mailto:oragantiakarsh@gmail.com">oragantiakarsh@gmail.com</a>
+    <a class="btn btn-g" href="https://www.linkedin.com/in/akarshoraganti" target="_blank" rel="noreferrer">LinkedIn</a>
+    <a class="btn btn-g" href="https://github.com/Akarsh7870" target="_blank" rel="noreferrer">GitHub</a>
+  </div>
+</div></section>
+
+<footer><div class="wrap foot">
+  <span>© 2026 Akarsh Oraganti · Dublin, Ireland</span>
+  <span><a href="#top">Back to top ↑</a></span>
+</div></footer>
+</body>
 </html>
